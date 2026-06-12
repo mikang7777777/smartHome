@@ -1,0 +1,6 @@
+{
+  "name": "정보EDU",
+  "description": "컴퓨터교육 컴퓨터교재 연구 및 컴퓨팅 알고리즘, 디지털 표현(논리회로), 자료구조를 시각적으로 가르치는 인터랙티브 모바일 PWA 학습 교재",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

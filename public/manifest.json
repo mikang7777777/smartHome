@@ -1,0 +1,17 @@
+{
+  "short_name": "정보EDU",
+  "name": "정보EDU - 고등학교 정보 교육 학습 센터",
+  "description": "알고리즘 시각화, 자료구조 학습 및 AI 튜터와 함께하는 정보 교육 앱",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3242/3242257.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait"
+}
